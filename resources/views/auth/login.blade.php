@@ -8,7 +8,7 @@
 <body>
     <div class="container" style="max-width: 400px; margin-top: 100px;">
         <header>
-            <h1>Login Aplikasi</h1>
+            <h1>Selamat Datang</h1>
             <p>Silakan masuk untuk mengelola data</p>
         </header>
 
@@ -31,6 +31,10 @@
                 </div>
                 <button type="submit" class="btn-submit">Masuk</button>
             </form>
+
+            <div style="margin-top: 20px; text-align: center;">
+                <p style="font-size: 14px;">Belum punya akun? <a href="{{ route('register') }}" style="color: #007bff; text-decoration: none;">Daftar di sini</a></p>
+            </div>
         </section>
     </div>
 </body>
