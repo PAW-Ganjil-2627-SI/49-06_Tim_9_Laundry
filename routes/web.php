@@ -4,6 +4,7 @@ use App\Http\Controllers\AuthController;
 use App\Http\Controllers\BahanPembersihController;
 use App\Http\Controllers\MesinController;
 use App\Http\Controllers\PelangganController;
+use App\Http\Controllers\LayananController;
 use Illuminate\Support\Facades\Route;
 
 // Halaman utama (sesuaikan ke dashboard/portal bersama jika sudah ada)
