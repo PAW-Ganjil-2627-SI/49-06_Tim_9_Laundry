@@ -7,7 +7,7 @@ use App\Http\Controllers\PelangganController;
 use Illuminate\Support\Facades\Route;
 
 // Halaman utama (sesuaikan ke dashboard/portal bersama jika sudah ada)
-Route::redirect('/', '/mesin');
+Route::redirect('/', '/login');
 
 // Autentikasi
 Route::get('/login', [AuthController::class, 'showLogin'])->name('login');
