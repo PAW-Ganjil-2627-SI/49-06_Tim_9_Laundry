@@ -56,3 +56,15 @@ Route::middleware(['auth', 'role:admin,petugas'])->group(function () {
         Route::delete('/pelanggan-delete-all', [PelangganController::class, 'deleteAll'])->name('pelanggan.deleteAll');
     });
 });
+Route::middleware(['auth', 'role:admin,petugas'])->group(function () {
+    Route::get('/layanan', [LayananController::class, 'index'])->name('layanan.index');
+    Route::get('/layanan/create', [LayananController::class, 'create'])->name('layanan.create');
+    Route::post('/layanan', [LayananController::class, 'store'])->name('layanan.store');
+    Route::get('/layanan/{layanan}/edit', [LayananController::class, 'edit'])->name('layanan.edit');
+    Route::put('/layanan/{layanan}', [LayananController::class, 'update'])->name('layanan.update');
+});
+
+// Route khusus Admin untuk menghapus layanan
+Route::middleware(['auth', 'role:admin'])->group(function () {
+    Route::delete('/layanan/{layanan}', [LayananController::class, 'destroy'])->name('layanan.destroy');
+});

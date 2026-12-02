@@ -24,6 +24,8 @@ Route::name('api.')->group(function () {
     Route::post('/login', [AuthController::class, 'login'])
         ->middleware('throttle:5,1')->name('login');
 
+    Route::apiResource('layanan', LayananController::class);
+
     Route::apiResource('mesin', MesinApiController::class)
         ->only(['index', 'store', 'show']);
 
