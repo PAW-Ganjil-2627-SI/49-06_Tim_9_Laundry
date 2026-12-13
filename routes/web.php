@@ -56,3 +56,6 @@ Route::middleware(['auth', 'role:admin,petugas'])->group(function () {
         Route::delete('/pelanggan-delete-all', [PelangganController::class, 'deleteAll'])->name('pelanggan.deleteAll');
     });
 });
+    Route::get('/api/bahanpembersih', function () {
+    return \App\Models\BahanPembersih::all();
+});
