@@ -3,6 +3,7 @@
 use App\Http\Controllers\Api\AuthController;
 use App\Http\Controllers\Api\DataController;
 use App\Http\Controllers\Api\MesinApiController;
+use App\Http\Controllers\Api\LayananController;
 use App\Http\Controllers\BahanPembersihApiController;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Route;
