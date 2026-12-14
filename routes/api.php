@@ -58,3 +58,4 @@ Route::name('api.')->group(function () {
 // })->middleware('auth:sanctum');
 
 // Route::apiResource('mesin', MesinApiController::class);
+//nambah aja rek
