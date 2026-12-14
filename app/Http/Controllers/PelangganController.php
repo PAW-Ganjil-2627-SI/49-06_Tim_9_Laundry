@@ -52,7 +52,7 @@ class PelangganController extends Controller
 
         return redirect()->route('pelanggan.index')->with('success', 'Data berhasil dihapus');
     }
-    public function deleteAll()
+    public function deleteALL()
     {
         Pelanggan::truncate();
 
