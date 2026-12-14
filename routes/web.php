@@ -69,3 +69,7 @@ Route::middleware(['auth', 'role:admin,petugas'])->group(function () {
 Route::middleware(['auth', 'role:admin'])->group(function () {
     Route::delete('/layanan/{layanan}', [LayananController::class, 'destroy'])->name('layanan.destroy');
 });
+
+Route::get('/api/pelanggan-publik', function () {
+    return response()->json(\App\Models\Pelanggan::all());
+});
