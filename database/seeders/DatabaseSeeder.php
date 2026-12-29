@@ -30,5 +30,8 @@ class DatabaseSeeder extends Seeder
                 'role' => 'petugas',
             ]
         );
+        $this->call([
+            PelangganSeeder::class,
+        ]);
     }
 }
