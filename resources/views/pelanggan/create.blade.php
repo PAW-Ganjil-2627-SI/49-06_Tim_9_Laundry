@@ -32,6 +32,7 @@
                                 <th style="width: 25%;">Nama Pelanggan</th>
                                 <th style="width: 20%;">Nomor Telepon</th>
                                 <th style="width: 20%;">Jumlah Berat</th>
+                                <th style ="widht: 20%> Nama Bahan </th>
                                 <th class="text-center" style="width: 10%;">Aksi</th>
                             </tr>
                         </thead>

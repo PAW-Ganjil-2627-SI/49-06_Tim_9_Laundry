@@ -13,6 +13,7 @@ class PelangganController extends Controller
     }
     public function create()
     {
+        $NamaBahan = NamaBahan::all();
         return view('pelanggan.create');
     }
     public function store(Request $request)
@@ -21,6 +22,7 @@ class PelangganController extends Controller
             'nama_pelanggan' => 'required|string',
             'nomor_telepon'  => 'required|string',
             'berat'          => 'required|numeric',
+            'nama_bahan'     => 'required|string',
         ]);
 
         Pelanggan::create($request->all());
@@ -30,7 +32,8 @@ class PelangganController extends Controller
     public function edit($id)
     {
         $pelanggan = Pelanggan::findOrFail($id);
-        return view('pelanggan.edit', compact('pelanggan'));
+        $NamaBahan = NamaBahan::all();
+        return view('pelanggan.edit', compact('pelanggan','NamaBahan'));
     }
     public function update(Request $request, $id)
     {
@@ -38,6 +41,7 @@ class PelangganController extends Controller
             'nama_pelanggan' => 'required|string',
             'nomor_telepon'  => 'required|string',
             'berat'          => 'required|numeric',
+            'nama_bahan'     => 'required|string',
         ]);
 
         $pelanggan = Pelanggan::findOrFail($id);
