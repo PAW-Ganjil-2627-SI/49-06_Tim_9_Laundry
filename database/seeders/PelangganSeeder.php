@@ -15,5 +15,16 @@ class PelangganSeeder extends Seeder
             'nomor_telepon' => '081224722640',
             'berat' => 5,
         ]);
+
+        Pelanggan::create([
+            'nama_pelanggan'=> 'Fargan Zukruf',
+            'nomor_telepon' => '083171292729',
+            'berat' => 10,
+        ]);
+        Pelanggan::create([
+            'nama_pelanggan'=> 'Dimas Ardiansah',
+            'nomor_telepon' => '081350708960',
+            'berat' => 5,
+        ]);
     }
 }
