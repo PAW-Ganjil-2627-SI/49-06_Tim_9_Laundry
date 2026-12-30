@@ -32,6 +32,7 @@
                     <input type="text" id="kode" name="kode" value="{{ old('kode') }}" required placeholder="Contoh: MC-004">
                 </div>
 
+
                 <div class="form-group">
                     <label for="jenis">Jenis Mesin</label>
                     <input type="text" id="jenis" name="jenis" value="{{ old('jenis') }}" required placeholder="Contoh: Mesin Cuci Top Load">
