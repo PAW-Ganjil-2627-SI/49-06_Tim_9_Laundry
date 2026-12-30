@@ -15,7 +15,8 @@ class LayananController extends Controller
 
     public function create()
     {
-        return view('layanan.create');
+        $mesins = Mesin:: orderBy('nama_mesin')->get();
+        return view('layanan.create',compact('mesins'));
     }
 
     public function store(Request $request)
@@ -26,6 +27,7 @@ class LayananController extends Controller
             'harga'      => 'required|numeric',
             'estimasi'   => 'required|string|max:255',
             'deskripsi'  => 'nullable|string',
+            'mesin_id'   => 'nullable|exist:mesins,id',
         ]);
 
         Layanan::create($request->all());
@@ -35,7 +37,8 @@ class LayananController extends Controller
 
     public function edit(Layanan $layanan)
     {
-        return view('layanan.edit', compact('layanan'));
+    $mesins = Mesin:: orderBy('nama_mesin')->get();
+    return view('layanan.edit', compact('mesins'));
     }
 
     public function update(Request $request, Layanan $layanan)

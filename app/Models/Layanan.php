@@ -12,5 +12,9 @@ class Layanan extends Model
         'harga',
         'estimasi',
         'deskripsi',
+        'mesin_id'
     ];
+    public function mesin() {
+        return $this->belongsTo(Mesin::class);
+    }
 }
